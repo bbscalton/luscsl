@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="General">
+  <rect width="1200" height="675" fill="#0b3d2e"/>
+  <path d="M0 470 C180 420 260 520 430 470 C620 410 700 530 900 470 C1040 430 1120 490 1200 460 L1200 675 L0 675 Z" fill="#0a3326"/>
+  <g fill="none" stroke="#e8f0ec" stroke-width="3" opacity="0.55">
+    <path d="M80 150 H1120"/>
+    <path d="M140 150 V250"/>
+    <path d="M360 150 V230"/>
+    <path d="M620 150 V250"/>
+    <path d="M880 150 V230"/>
+    <path d="M1060 150 V250"/>
+    <path d="M140 250 H360"/>
+    <path d="M620 250 H880"/>
+  </g>
+  <circle cx="168" cy="168" r="54" fill="#083326" stroke="#e8f0ec" stroke-width="4"/>
+  <path d="M168 128 L188 176 H148 Z" fill="#e8f0ec"/>
+  <text x="168" y="250" text-anchor="middle" fill="#ffffff" font-family="DM Sans, Arial, sans-serif" font-size="28" font-weight="700">LUSCSL</text>
+  <text x="80" y="560" fill="#ffffff" font-family="DM Sans, Arial, sans-serif" font-size="64" font-weight="700">General</text>
+  <text x="80" y="610" fill="#e8f0ec" font-family="DM Sans, Arial, sans-serif" font-size="28">Linden Utility Services Co-op</text>
+</svg>
